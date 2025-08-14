@@ -1,0 +1,42 @@
+.review_card_wrapper {
+    max-width: 100%;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: var(--white_color);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 1rem;
+    overflow: hidden;
+}
+
+.review_card_wrapper .person {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.review_card_wrapper .person img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.review_card_wrapper .person .name span {
+    color: var(--primary_color);
+}
+
+.review_card_wrapper .review {
+    line-height: 1.4;
+    /* max-width: 300px; */
+}
+
+.review_card_wrapper .rating {
+    display: flex;
+    gap: 5px;
+}  
+
+.review_card_wrapper .rating .star {
+    color: var(--primary_color);
+    font-size: 1.2rem;
+}

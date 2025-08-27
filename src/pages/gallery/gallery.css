@@ -1,0 +1,197 @@
+#Gallery_showcase {
+    position: relative;
+    background: url('/public/truckworker1.jpg')center center/cover;
+    /* margin-bottom: 5rem; */
+}
+
+#Gallery_showcase:after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, .7);
+}
+
+.gallery_showcase_wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 80vh;
+    position: relative;
+    z-index: 1;
+    padding: 1rem;
+    /* margin: 1rem ; */
+}
+
+.gallery_showcase_wrapper h1 {
+    font-size: clamp(2rem, 15vw, 4rem);
+    font-weight: 400;
+    text-align: left;
+    color: var(--white_color);
+    max-width: 500px;
+}
+
+.gallery_showcase_wrapper p {
+    color: var(--white_color);
+    max-width: 400px;
+    padding: 2rem 0;
+    line-height: 1.2;
+    font-weight: 300;
+}
+
+
+
+/* ============ SECTION: GALLERY_MAIN ============ */
+#gallery_main {
+    position: relative;
+    background-color: var(--primary_color);
+    padding: 4rem 0;
+}
+
+
+.gallery_main_wrapper {
+    margin: auto;
+    max-width: 100%;
+
+}
+
+.gallery_main_wrapper .med_epuipment h3,
+.gallery_main_wrapper .customer_gallery h3 {
+    margin-top: 3rem;
+}
+
+.gallery_main_wrapper .heading {
+    margin: 2rem auto;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1;
+    width: 90%;
+    text-align: center;
+}
+
+
+.gallery_main_wrapper .heading h3 {
+    color: var(--white_color);
+    margin-bottom: 1rem;
+}
+
+.gallery_main_wrapper .heading p {
+    color: var(--white_color);
+    /* max-width: 50%; */
+}
+
+/* .gallery_main_wrapper .gallery_buttons p {
+    font-size: 1rem;
+    padding: 1rem;
+} */
+
+.gallery_main_wrapper .gallery_view_grid {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    /* grid-template-columns: repeat(auto-fit, minmax(, 1fr)); */
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    max-width: 100%;
+}
+
+.carousel_controls {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.carousel_controls button {
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    cursor: pointer;
+    position: absolute;
+    z-index: 2;
+    background-color: rgba(0, 0, 0, .8);
+    color: var(--white_color);
+    border: 0;
+    outline: 0;
+}
+
+.carousel_controls .btn_left {
+    left: 1.5rem;
+    bottom: 50%;
+}
+
+.carousel_controls .btn_right {
+    right: 1.5rem;
+    bottom: 50%;
+}
+
+.carousel_controls button:disabled {
+    opacity: 0.4;
+    /* make it look faded */
+    cursor: not-allowed;
+    /* change the cursor */
+}
+
+.gallery_main_wrapper .gallery_view {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.gallery_view.carousel {
+    display: flex;
+    gap: 1rem;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    padding-bottom: 1rem;
+    -webkit-overflow-scrolling: touch;
+    /* for iOS smooth scrolling */
+}
+
+.gallery_view.carousel::-webkit-scrollbar {
+    height: 8px;
+    background: transparent;
+}
+
+.gallery_view.carousel::-webkit-scrollbar-thumb {
+    /* background: #ccc;
+  border-radius: 4px; */
+    display: none;
+}
+
+
+
+@media screen and (max-width:900px) {
+    .gallery_view.carousel {
+        overflow: hidden;
+    }
+
+
+    .gallery_main_wrapper .heading {
+        margin-bottom: 3rem;
+    }
+
+}
+
+
+@media screen and (max-width:500px) {
+    .gallery_showcase_wrapper{
+        min-height: 60vh;
+    }
+
+    .gallery_showcase_wrapper h1 {
+    font-size: 3rem;
+}
+
+.gallery_main_wrapper .heading h3 {
+    font-size: 2.2rem;
+}
+}

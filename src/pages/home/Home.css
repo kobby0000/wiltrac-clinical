@@ -23,20 +23,22 @@
 
 /* ...existing code... */
 .showcase_content {
-  opacity: 0;
-  position: absolute;
-  width: 90%;
-  left: 0;
-  top: 0;
-  z-index: 1;
-  transition: opacity 0.7s;
-  pointer-events: none;
+    opacity: 0;
+    position: absolute;
+    width: 90%;
+    left: 0;
+    top: 0;
+    z-index: 1;
+    transition: opacity 0.7s;
+    pointer-events: none;
 }
+
 .showcase_content.active {
-  opacity: 1;
-  z-index: 1;
-  position: relative;
+    opacity: 1;
+    z-index: 1;
+    position: relative;
 }
+
 /* Ensure .home_showcase_wrapper is positioned */
 
 /* ...existing code... */
@@ -65,30 +67,23 @@
     padding: 10px 20px;
     background-color: var(--primary_color);
     color: #fff;
-    transition:  300ms ease-in-out;
+    transition: 300ms ease-in-out;
 }
 
-.home_showcase_wrapper .showcase_content a:first-child {
-   background-color: var(--secondary_color);
-}
-
-.home_showcase_wrapper .showcase_content a:first-child:hover,
-.home_showcase_wrapper .showcase_content a:first-child:focus {
-   background-color: var(--white_color);
-   color: var(--secondary_color);
-}
-
-.home_showcase_wrapper .showcase_content a:hover,
-.home_showcase_wrapper .showcase_content a:focus {
+.home_showcase_wrapper .showcase_content .home_btns a:first-child {
     background-color: var(--secondary_color);
 }
 
+.home_showcase_wrapper .showcase_content .home_btns a:first-child:hover {
+    background-color: var(--white_color);
+}
 
 
-                   /* ============ SECTION: Why Us ============ */
+
+/* ============ SECTION: Why Us ============ */
 .why_us_wrapper {
     margin: 5rem auto;
-    padding: 1rem;   
+    padding: 1rem;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -109,7 +104,7 @@
     font-size: 1.7em;
     font-weight: 300;
     color: var(--primary_color);
-    margin-bottom: .6rem;
+    margin-bottom: 1rem;
 }
 
 .why_us_wrapper .top p {
@@ -119,7 +114,7 @@
 .why_us_wrapper .bottom {
     display: flex;
     flex-direction: row;
-    justify-content: center ;
+    justify-content: center;
     align-items: flex-start;
     gap: 1rem;
     /* flex-wrap: wrap; */
@@ -127,7 +122,7 @@
 
 .why_us_wrapper .bottom .card {
     /* background-color: var(--white_color); */
-    padding: 2rem 1rem ;
+    padding: 2rem 1rem;
     /* border-radius: 8px; */
     /* box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); */
     text-align: center;
@@ -158,8 +153,8 @@
 }
 
 
-          
-            /* ============ SECTION: HOME_SERVICES ============ */
+
+/* ============ SECTION: HOME_SERVICES ============ */
 #home_services {
     min-height: 100vh;
     background-color: var(--secondary_color);
@@ -172,8 +167,8 @@
     margin-right: auto;
     padding: 1rem;
     padding-bottom: 4rem;
-    display: flex;   
-    flex-direction: column;   
+    display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
     color: var(--white_color);
@@ -192,26 +187,26 @@
 
 .home_services_wrapper .medic,
 .home_services_wrapper .truck {
-   display: flex;
-   flex-direction: column;
-   align-items: center;
-   justify-content: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
 }
 
 .home_services_wrapper .truck .btn:hover,
-.home_services_wrapper .truck .btn:focus{
-    background-color:  var(--secondary_color);
+.home_services_wrapper .truck .btn:focus {
+    background-color: var(--secondary_color);
     color: var(--white_color);
 }
 
 .home_services_wrapper .top {
-   display: flex;
-   flex-direction: row;
+    display: flex;
+    flex-direction: row;
     margin: 2rem 0;
-    
+
 }
 
-.home_services_wrapper .top h2{
+.home_services_wrapper .top h2 {
     display: inline-block;
     margin-bottom: .3rem 0;
     max-width: 50%;
@@ -226,20 +221,20 @@
 .home_services_wrapper .bottom {
     display: flex;
     flex-direction: row;
-    justify-content: center ;
+    justify-content: center;
     align-items: flex-start;
     gap: 1rem;
     margin-bottom: 3rem;
 }
 
-.home_services_wrapper .truck{
+.home_services_wrapper .truck {
     background-color: var(--white_color);
     background: rgba(var(--white_rgb), 0.99);
     padding: 1rem 2rem;
     margin-top: 2rem;
 }
 
-.home_services_wrapper .truck .top h2{
+.home_services_wrapper .truck .top h2 {
     color: var(--grey_dark_color);
 }
 
@@ -249,13 +244,14 @@
 
 
 
-           /* ============ SECTION: HOME_PROCESS ============ */
+/* ============ SECTION: HOME_PROCESS ============ */
 .home_process_wrapper {
     display: flex;
     flex-direction: row;
     align-items: flex-start;
     justify-content: center;
-    align-items: stretch; /* Ensures both sides stretch to same height */
+    align-items: stretch;
+    /* Ensures both sides stretch to same height */
     margin-bottom: 5rem;
     width: 60%;
     height: 500px;
@@ -263,9 +259,9 @@
 
 .home_process_wrapper .left,
 .home_process_wrapper .right {
-   width: 50%;
-   height: 100%;
-  
+    width: 50%;
+    height: 100%;
+
 }
 
 .home_process_wrapper .left img {
@@ -337,7 +333,7 @@
 #statement::before {
     content: '';
     position: absolute;
-    top :0;
+    top: 0;
     left: 0;
     width: 100%;
     height: 100%;
@@ -355,9 +351,10 @@
     color: #fff;
     position: relative;
     z-index: 1;
+    height: 100%;
 }
 
-.statement_wrapper h2{
+.statement_wrapper h2 {
     font-size: 1.7rem;
     margin-bottom: .5rem;
 }
@@ -368,8 +365,8 @@
 }
 
 
-/* ============ SECTION: HOME_REVIEW ============ */ */
-#home_review {
+/* ============ SECTION: HOME_REVIEW ============ */
+*/ #home_review {
     background-color: var(--secondary_color);
     padding: 2rem;
     margin-bottom: 5rem;
@@ -394,15 +391,15 @@
 
 .home_review_wrapper .bottom {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr ));
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
     align-items: center;
     gap: 10px;
 }
 
 
-/* =================== SECTION: HOME_FAQ ============ */ 
+/* =================== SECTION: HOME_FAQ ============ */
 #home_faq {
-    background: linear-gradient(190deg, #001636,#002F4E,hwb(204 0% 58%) );
+    background: linear-gradient(190deg, #001636, #002F4E, hwb(204 0% 58%));
 }
 
 .home_faq_wrapper {
@@ -466,3 +463,219 @@
 }
 
 
+
+/* ============ MEDIS QUERIES ============ */
+@media screen and (max-width:960px) {
+
+    /* ============ SECTION: HOME_PROCESS ============ */
+    .home_process_wrapper {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 5rem;
+        width: 100%;
+        height: auto;
+    }
+
+    .home_process_wrapper .left,
+    .home_process_wrapper .right {
+        width: 50%;
+    }
+
+    .home_process_wrapper .left {
+        display: none;
+    }
+
+    .home_process_wrapper .right {
+        background: url('../../../public/med.jpg')center center/cover;
+        padding: 4rem 2rem;
+        position: relative;
+        z-index: 1;
+        align-items: center;
+    }
+
+    .home_process_wrapper .right::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(209, 53, 0, .9);
+        z-index: -1;
+    }
+
+    .home_process_wrapper .right .heading h3 {
+        font-size: 2rem;
+        color: #fff;
+        margin-bottom: 2rem;
+    }
+
+    .home_process_wrapper .right .heading .underline {
+        background-color: var(--secondary_color);
+        width: 20%;
+        margin-top: .8rem;
+    }
+
+    .home_process_wrapper .right .content {
+        font-size: 14px;
+        /* border: 1px solid; */
+        width: fit-content;
+    }
+}
+
+@media screen and (max-width:700px) {
+
+    .why_us_wrapper .top_heading {
+        display: inline-block;
+        margin-bottom: .3rem;
+    }
+
+    .why_us_wrapper .top_heading h2 {
+        margin-bottom: 1rem;
+    }
+
+    .why_us_wrapper .bottom {
+        flex-direction: column;
+    }
+
+    .why_us_wrapper .bottom .card {
+        padding: 1rem;
+        max-width: 300px;
+    }
+
+    .why_us_wrapper .bottom .card img {
+        width: 70px;
+        margin-bottom: 0;
+    }
+
+
+    /* ============ SECTION: HOME_SERVICES ============ */
+
+    .home_services_wrapper .btn {
+        margin-bottom: 3rem;
+    }
+
+    .home_services_wrapper .medic,
+    .home_services_wrapper .truck {
+        flex-direction: column;
+    }
+
+    .home_services_wrapper .top {
+        flex-direction: column;
+        padding: 1rem 0;
+    }
+
+    .home_services_wrapper .top h2 {
+        max-width: 100%;
+        text-align: center;
+        font-size: 2.5rem;
+   
+    }
+
+    .home_services_wrapper .top p {
+        text-align: center;
+        max-width: 100%;
+        padding: 2rem 0;
+    }
+
+    .home_services_wrapper .bottom {
+        flex-direction: column;
+        gap: 4rem;
+    }
+
+    .home_services_wrapper .truck .top h2 {
+        color: var(--grey_dark_color);
+    }
+
+    .home_services_wrapper .truck .top p {
+        color: var(--grey_dark_color);
+    }
+
+    /* ============ SECTION: HOME_PROCESS ============ */
+
+    .home_process_wrapper .left,
+    .home_process_wrapper .right {
+        width: 70%;
+    }
+
+    /* ============ SECTION: STATEMENT ============ */
+    #statement {
+        height: 70vh;
+    }
+
+    .statement_wrapper {
+        flex-direction: column;
+        gap: 2rem;
+        height: 70vh;
+    }
+
+    .statement_wrapper h2 {
+        font-size: 1.7rem;
+        margin-bottom: .5rem;
+    }
+
+    .statement_wrapper h2,
+    .statement_wrapper p {
+        max-width: 400px;
+    }
+
+
+    /* ============ SECTION: HOME_PARTNERS ============ */
+.home_partners_wrapper {
+    width: 100%;
+}
+
+.home_partners_wrapper .top {
+    max-width: 500px;
+    margin-bottom: 2rem;
+}
+
+.home_partners_wrapper .bottom {
+    gap: 1rem;
+}
+
+.home_partners_wrapper .bottom img {
+    width: 100px;
+    height: 80px;
+}
+}
+
+
+@media screen and (max-width:450px) {
+    /* .home_services_wrapper {
+        width: 100%;
+    } */
+    
+    .home_showcase_wrapper .showcase_content h1 {
+    font-size: 2.3rem;
+}
+
+    .why_us_wrapper .bottom .card {
+        max-width: 100%;
+    }
+
+    .home_process_wrapper .right {
+        align-items: flex-start;
+    }
+
+    .home_process_wrapper .right .heading {
+        align-self: center;
+    }
+
+    .home_partners_wrapper .top {
+        max-width: 350px;
+    }
+
+    .home_partners_wrapper .bottom {
+    gap: 1rem;
+}
+
+.home_partners_wrapper .bottom img {
+    width: 60px;
+    height: 80px;
+}
+
+
+}

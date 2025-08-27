@@ -6,10 +6,13 @@ import Layout from './layout/Layout'
 import {
   Home,
   About,
-  Testimonials,
+  Gallery,
   Services,
   Contact,
-  ErrorPage
+  Team,
+  ErrorPage,
+  Policy,
+  Terms
 } from './pages/index'
 
 
@@ -26,8 +29,11 @@ const App = () => {
           <Route index element={<Home />} />
           <Route path='/about-us' element={<About />} />
           <Route path='/services' element={<Services />} />
-          <Route path='/testimonials' element={<Testimonials />} />
+          <Route path='/gallery' element={<Gallery />} />
+          <Route path='/our-team' element={<Team/>} />
           <Route path="/contact-us" element={<Contact />} />
+          <Route path='/terms&conditions' element={<Terms/>} />
+          <Route path="/privacy-policy" element={<Policy />} />
           <Route path='*' element={<ErrorPage />} />
           </Route>
         </Routes>

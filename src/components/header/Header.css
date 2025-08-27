@@ -3,7 +3,7 @@
     position: fixed;
     top: 0;
     left: 0;
-    z-index: 1000;
+    z-index: 100;
     margin: auto;
     display: flex;
     align-items: center;
@@ -14,9 +14,7 @@
     display: flex;
     flex-direction: row;
     align-items: center;
-    justify-content: center;
     justify-content: space-between;
-    align-items: center;
     gap: 1rem;
     padding: 10px 10px;
     /* padding: 1rem; */
@@ -80,8 +78,6 @@
 
 .header_wrapper .main_links .contact {
     display: flex;
-    align-items: flex-end;
-    justify-content: flex-end;
     background: var(--primary_color);
     padding: .6rem 1.5rem;
     transition: all .3s ease;
@@ -92,6 +88,7 @@
 .header_wrapper .main_links .contact a {
     color: #fff;
     transition: color .3s ease;
+    display: inline-block;
 }
 
 .header_wrapper .main_links .contact:hover {
@@ -111,7 +108,7 @@
 
 .header_wrapper .humburger_menu .menu_icon {
     font-size: 2rem;
-    color: var(--primary_color);
+    color: var(--white_color);
     position: absolute;
 }
 
@@ -134,42 +131,31 @@
         flex-direction: column;
         width: 100%;
         height: 5rem;
-        background-color: #fff;
+        /* background-color: #fff; */
         transition: height .5s ease;
         padding: 0;
     }
+
+    .header_wrapper.header_scrolled {
+    background-color: var(--primary_color); 
+}
     
     #header .header_wrapper.header_wrapper_active {
-        background-color: rgba(0, 128, 128, 0.5);
+        background-color: rgba(0, 128, 128, 0.7);
         backdrop-filter: blur(5px);
         height: 100vh;
         overflow: hidden;
-        /* animation: header_slide 0.5s ease-in-out forwards; */
     }
-
-    /* @keyframes header_slide {
-        0%{
-        opacity: 0;
-            height: 0;
-        }
-        50% {
-            opacity: 0;
-        }   
-        100% {
-            height: 100vh;
-        }
-        
-    } */
 
     #header .header_wrapper .header_logo {
         position: absolute;
-        left: 20px;
+        left: 31px;
         top: 20px;
     }
 
-    #header .header_wrapper .header_logo img {
+    /* #header .header_wrapper .header_logo img {
         filter: brightness(1) invert(0);
-    }
+    } */
 
     #header .header_wrapper.header_wrapper_active .header_logo img {
         filter: brightness(0) invert(1);
@@ -186,11 +172,13 @@
         transform-origin: top;
         transition: all .5s ease;
         opacity: 0;
+        display: none;
     }
     .header_wrapper .main_links.main_links_active{
         height: auto;
         transform: scaleY(1);
         opacity: 1;
+        display: unset;
     }
 
     .header_wrapper .menu_links {
@@ -214,6 +202,8 @@
 
     .header_wrapper .contact {
         margin-top: 10px;
+        width: fit-content;
+        margin: auto;
     }
 
     #header .header_wrapper.header_wrapper_active .humburger_menu .menu_icon {
@@ -236,6 +226,10 @@
         top: 20px;
         right : 20px;
     } */
+
+    .header_wrapper .main_links .contact {
+    margin-top: 30px;
+}
 }
 
 @media screen and (max-width: 400px) {

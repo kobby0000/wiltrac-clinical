@@ -1,0 +1,219 @@
+#service_showcase {
+    height: 60vh;
+    background: url('/public/service_background.jpg')center center/cover;
+}
+
+.service_showcase_wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    height: 100%;
+}
+
+.service_showcase_wrapper h1 {
+    font-size: clamp(2rem, 15vw, 6rem);
+    font-weight: 400;
+    color: var(--white_color);
+}
+
+
+
+/* ============ SECTION: SERVICES_SPECIALIZATION ============ */
+#services_specialization {
+    margin-bottom: 5rem;
+    padding: 5rem 0;
+    background-color: var(--white_color);
+
+}
+
+.service_specialization_wrapper .heading {
+    max-width: 400px;
+}
+
+.service_specialization_wrapper h2 {
+    color: var(--primary_color);
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.spacialization_cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+
+
+/* ============ SECTION: SERVICES_MORE ============ */
+#services_more .top {
+    margin-bottom: 2rem;
+}
+
+#services_more .top h3 {
+    color: var(--orange_color);
+    margin-bottom: .7rem;
+}
+
+#services_more .middle {
+    min-height: 200px;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+#services_more .middle p {
+    color: var(--white_color);
+    max-width: 800px;
+    font-weight: 300;
+    font-size: 1rem;
+    line-height: 1.2;
+    max-width: 600px;
+}
+
+#services_more .middle .follow {
+    font-weight: 400;
+}
+
+#services_more .bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5rem;
+}
+
+#services_more .bottom .bottom_truck,
+#services_more .bottom .bottom_wiltrac {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+}
+
+#services_more .bottom .image {
+    position: relative;
+    max-width: 60%;
+}
+
+#services_more .bottom .image img {
+    border-radius: 5px;
+
+}
+
+#services_more .bottom .bottom_truck p {
+    text-align: right;
+}
+
+#services_more .bottom .bottom_truck .text p:first-child,
+#services_more .bottom .bottom_wiltrac .text p:first-child {
+    color: var(--orange_color);
+    padding-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+
+/* ============ SECTION: SERVICE_REACH ============ */
+#reach {
+    height: 300px;
+}
+
+#reach .reach_wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    margin: 3rem auto;
+    background: url('../../../public/service_contact.jpg')top center/cover;
+    position: relative;
+    height: 100%;
+    padding: 0 2rem;
+}
+
+#reach .reach_wrapper::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, .5);
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+#reach .reach_wrapper P {
+    position: relative;
+    z-index: 1;
+    font-weight: 300;
+    max-width: 400px;
+    color: var(--white_color);
+    font-size: 1rem;
+}
+
+#reach .reach_wrapper a {
+    position: relative;
+    z-index: 1;
+    color: var(--white_color);
+}
+
+#reach .reach_wrapper a:hover,
+#reach .reach_wrapper a:focus {
+    color: var(--primary_color);
+    background-color: var(--white_color);
+}
+
+
+
+
+/* ============ MEDIA QUERIES ============ */
+
+@media screen and (max-width:900px) {
+    /* ============ SECTION: SERVICES_MORE ============ */
+#services_more .top {
+    margin-bottom: 4rem;
+}
+
+#services_more .top p {
+    padding: .3rem 0;
+}
+
+#services_more .middle p {
+    padding: 1rem 2rem;
+}
+
+#services_more .bottom .bottom_truck,
+#services_more .bottom .bottom_wiltrac {
+    flex-direction: column;
+    gap: 2rem;
+}
+
+#services_more .bottom .bottom_wiltrac {
+    flex-direction: column-reverse;
+    gap: 2rem;
+    margin-bottom: 4rem;
+}
+
+#services_more .bottom .image {
+    max-width: 100%;
+}
+
+#services_more .bottom .bottom_truck p {
+    text-align: left;
+}
+}
+
+@media screen and (max-width:500px) {
+    .service_showcase_wrapper h1 {
+    font-size: 3rem;
+}
+
+#services_more .top h3 {
+    font-size: 2.2rem;
+}
+}

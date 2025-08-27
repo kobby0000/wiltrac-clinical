@@ -30,7 +30,7 @@ const Home = () => {
   useEffect(() => {
     const interval = setInterval(() => {
       setCurrent(prev => (prev + 1) % showcaseData.length);
-    }, 7500); // Change slide every 3.5 seconds
+    }, 6500); // Change slide every 3.5 seconds
     return () => clearInterval(interval);
   }, []);
 
@@ -47,11 +47,18 @@ const Home = () => {
               <h1>{item.title}</h1>
               <p>{item.desc}</p>
               <div className="home_btns">
-                <Link to="/services" className="btn">Explore Services</Link>
-                <Link to="/contact" className="btn btn-secondary">Contact Us</Link>
+                {item.btn_1 && (
+
+                <Link to="/services" className="btn">{item.btn_1}</Link>
+                )}
+
+                {item.btn_2 && (
+                  <Link to="/contact" className="btn btn-secondary">Contact Us</Link>
+                )}
               </div>
             </div>
           ))}
+
         </div>
       </section>
       <section id="why_us">
@@ -105,17 +112,17 @@ const Home = () => {
             </div>
             <div className="bottom">
               <Card
-                img="../../../public/gynecological-room-hospital.jpg"
+                img="/public/eqipment5.jpg"
                 title="Expert guidance"
                 desc="Our team of experts is here to guide you through the process of selecting the right equipment for your needs."
               />
               <Card
-                img="../../../public/equipment.jpg"
+                img="/public/equipment.jpg"
                 title="Training on Medical Devices"
                 desc="We offer competitive pricing and flexible financing options to make our services accessible to all."
               />
               <Card
-                img="../../../public/gynecological-room-hospital.jpg"
+                img="/public/equipment4.jpg"
                 title="Maintenance and Repair Services"
                 desc="We adhere to the highest professional standards in all our services, ensuring reliability and trust."
               />
@@ -124,7 +131,7 @@ const Home = () => {
           </div>
           <div className="truck">
             <div className="top" >
-              <h2>Our Professional Clinical Equipment Support Services</h2>
+              <h2>Unquestionable Quality Trucks for you needs</h2>
               <p>Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et massa mi. Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et massa mi. </p>
             </div>
             <div className="bottom">

@@ -1,0 +1,270 @@
+#about_showcase {
+    background: url('../../../public/truck10.jpg') center center/cover;
+    min-height: 60vh;
+    position: relative;
+}
+
+#about_showcase:before {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+/* ============ SECTION: ABOUT_BUSINESSES =========== */
+#about_businesses {
+    background-color: rgb(243, 247, 250);
+}
+
+.about_showcase_wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 60vh;
+}
+
+.about_showcase_wrapper h1 {
+    font-size: clamp(2rem, 15vw, 6rem);
+    font-weight: 400;
+    color: #fff;
+    position: relative;
+    z-index: 2;
+}
+
+.about_businesses_wrapper .trucks,
+.about_businesses_wrapper .wiltrac {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    min-width: 0;
+    width: 100%;
+}
+
+.about_businesses_wrapper .text {
+    padding: 1rem;
+    margin-top: .5rem;
+    flex: 1;
+
+}
+
+.about_businesses_wrapper h2 {
+    color: var(--orange_color);
+    font-size: clamp(1.5rem, 10vw, 2.5rem);
+    margin-bottom: 1rem;
+}
+
+.about_businesses_wrapper p {
+    padding-bottom: 1rem;
+}
+
+.about_businesses_wrapper p:nth-child(2) {
+    font-size: 1.3rem;
+    letter-spacing: 2px;
+    max-width: 400px;
+    font-weight: 300;
+}
+
+.about_businesses_wrapper .image {
+    height: auto;
+    flex: 1;
+}
+
+.about_businesses_wrapper .image img {
+    /* border: 6px solid var(--primary_color); */
+    box-shadow: rgba(63, 71, 77, 0.6);
+
+}
+
+
+/* ============ SECTION: ABOUT_NUMBERS ============ */
+.about_numbers_wrapper {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 3rem 1rem;
+    margin: 5rem auto;
+    background-color: #fff;
+}
+
+.about_numbers_wrapper .main p:first-child {
+    font-size: 4rem;
+    line-height: 1;
+    font-weight: 500;
+}
+
+.about_numbers_wrapper .main p:first-child span {
+    color: var(--orange_color);
+}
+
+.about_numbers_wrapper .main p:last-child {
+    font-size: 1.4rem;
+}
+
+
+
+/* ============ SECTION: STORY ============ */
+#about_story {
+    margin-bottom: 5rem;
+}
+
+.about_story_wrapper {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 1rem;
+}
+
+.about_story_wrapper .left {
+    max-width: 50%;
+}
+
+.about_story_wrapper .left h2 {
+    padding: 1rem 0;
+}
+
+.about_story_wrapper .right {
+    max-width: 50%;
+}
+
+
+
+
+/* ============ MEDIA QUERIES ============ */
+
+@media screen and (max-width: 950px) {
+    .about_showcase_wrapper {
+        justify-content: flex-start;
+        min-height: 60vh;
+    }
+
+    /* ============ SECTION: ABOUT_BUSINESSES =========== */
+    #about_businesses {
+        background-color: rgb(243, 247, 250);
+    }
+
+    .about_businesses_wrapper .trucks {
+        flex-direction: column-reverse;
+    }
+
+    .about_businesses_wrapper .wiltrac {
+        flex-direction: column;
+    }
+
+    .about_businesses_wrapper h2 {
+        max-width: 500px;
+        font-size: 2.2rem;
+    }
+
+    .about_businesses_wrapper p {
+        padding-bottom: 1rem;
+    }
+
+    .about_businesses_wrapper p:nth-child(2) {
+        font-size: 1.2rem;
+        max-width: 700px;
+    }
+
+
+    /* ============ SECTION: ABOUT_NUMBERS ============ */
+    .about_numbers_wrapper {
+        padding: 3rem 2rem;
+    }
+
+    .about_numbers_wrapper .main p:first-child {
+        font-size: 2.5rem;
+    }
+
+
+    .about_numbers_wrapper .main p:last-child {
+        font-size: 1.2rem;
+        margin-top: .7rem;
+    }
+
+
+
+    /* ============ SECTION: STORY ============ */
+    #about_story {
+        margin-bottom: 5rem;
+    }
+
+    .about_story_wrapper {
+        flex-direction: column-reverse;
+        width: 90%;
+    }
+
+    .about_story_wrapper .left {
+        max-width: 100%;
+        margin-top: 2rem;
+    }
+
+    .about_story_wrapper .left h2 {
+        padding: 1rem 0;
+        font-size: 2.2rem;
+    }
+
+    .about_story_wrapper .right {
+        max-width: 100%;
+    }
+
+
+}
+
+@media screen and (max-width:600px) {
+    .about_numbers_wrapper {
+        padding: 3rem 1rem;
+    }
+
+    .about_numbers_wrapper .main p:first-child {
+        font-size: 2rem;
+    }
+
+
+    .about_numbers_wrapper .main p:last-child {
+        font-size: 1rem;
+        margin-top: .7rem;
+    }
+
+    .about_story_wrapper {
+        width: 100%;
+    }
+
+    .about_story_wrapper .left {
+        padding: 0 2rem;
+    }
+
+}
+
+
+
+@media screen and (max-width:500px) {
+    .about_showcase_wrapper h1 {
+        font-size: 3rem;
+    }
+
+    .about_businesses_wrapper {
+        width: 100%;
+    }
+
+    .about_businesses_wrapper h2 {
+        font-size: 2rem;
+    }
+
+    .about_businesses_wrapper .wiltrac {
+        margin-top: 5rem;
+    }
+
+    .about_numbers_wrapper .main p:first-child {
+        font-size: 1.7rem;
+    }
+
+
+    .about_numbers_wrapper .main p:last-child {
+        font-size: 12px;
+        margin-top: .7rem;
+    }
+}

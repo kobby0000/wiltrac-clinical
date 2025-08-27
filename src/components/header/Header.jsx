@@ -1,4 +1,4 @@
-import React,{useState, useEffect} from 'react';
+import React, { useState, useEffect } from 'react';
 import './Header.css';
 import { FiMenu } from "react-icons/fi";
 import { CgClose } from "react-icons/cg";
@@ -19,8 +19,8 @@ const Header = () => {
         return () => window.removeEventListener('scroll', handleScroll);
     }, []);
 
-  const handleToggleMenu = () => {
-        setIsMenuOpen(!isMenuOpen); 
+    const handleToggleMenu = () => {
+        setIsMenuOpen(!isMenuOpen);
     }
 
     const handleLinkClick = () => {
@@ -32,42 +32,45 @@ const Header = () => {
         <>
             <nav id='header'>
                 <div className={
-                `${isMenuOpen ? "header_wrapper header_wrapper_active" : "header_wrapper container"}${scrolled ? " header_scrolled" : ""}`
-            }>
+                    `${isMenuOpen ? "header_wrapper header_wrapper_active" : "header_wrapper container"}${scrolled ? " header_scrolled" : ""}`
+                }>
                     {/* <div className="container"> */}
                     <Link to='/' onClick={handleLinkClick} className="header_logo"><img src="/logo.png" alt="wiltrac logo" /></Link>
-                    <div className={!isMenuOpen ?"main_links" : "main_links main_links_active"}>
+                    <div className={!isMenuOpen ? "main_links" : "main_links main_links_active"}>
                         <ul className="menu_links">
                             <li onClick={handleLinkClick}>
-                                <NavLink to="/" className={({ isActive }) => "nav_link" + (isActive ? " active_nav" : "")}>Home</NavLink></li>
+                                <NavLink to="/" className={({ isActive }) => "nav_link" + (isActive ? "active_nav" : "")}>Home</NavLink></li>
 
                             <li onClick={handleLinkClick}>
                                 <NavLink to="/about-us" className={({ isActive }) => "nav_link" + (isActive ? " active_nav" : "")}>About us</NavLink></li>
-                            <li >
+                            <li onClick={handleLinkClick}>
+                                <NavLink to="/services" className={({ isActive }) => "nav_link" + (isActive ? " active_nav" : "")}>Services</NavLink>
+                            </li>
 
-                                <NavLink to="/services" className={({ isActive }) => "nav_link" + (isActive ? " active_nav" : "")}>Services</NavLink></li>
                             <li onClick={handleLinkClick}>
 
-                                <NavLink to="/testimonials" className={({ isActive }) => "nav_link" + (isActive ? " active_nav" : "")}>Testimonials</NavLink></li>
-                                
+                                <NavLink to="/gallery" className={({ isActive }) => "nav_link" + (isActive ? " active_nav" : "")}>Gallery</NavLink>
+                            </li>
+
                             <li onClick={handleLinkClick}>
-                                <NavLink to="/" className={({ isActive }) => "nav_link" + (isActive ? " active_nav" : "")}>Gallary</NavLink></li>
+                                <NavLink to="/our-team" className={({ isActive }) => "nav_link" + (isActive ? " active_nav" : "")}>Our Team</NavLink>
+                            </li>
                         </ul>
 
                         <div className="contact">
-                            <Link  to="/contact-us" onClick={handleLinkClick}>Contact Us</Link>
+                            <Link to="/contact-us" onClick={handleLinkClick}>Contact Us</Link>
                         </div>
                         <div>
-                       
+
                         </div>
                     </div>
-                     <div className={ isMenuOpen ? "humburger_menu active" : "humburger_menu " } onClick={handleToggleMenu}>
-                            {isMenuOpen ? 
-                             <CgClose className="menu_icon" />
-                             :
-                             <FiMenu className="menu_icon" />
-                            }
-                        </div>
+                    <div className={isMenuOpen ? "humburger_menu active" : "humburger_menu "} onClick={handleToggleMenu}>
+                        {isMenuOpen ?
+                            <CgClose className="menu_icon" />
+                            :
+                            <FiMenu className="menu_icon" />
+                        }
+                    </div>
 
                     {/* </div> */}
                 </div>

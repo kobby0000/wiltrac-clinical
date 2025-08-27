@@ -5,7 +5,7 @@
 --primary_light_color: #002F4E;
 --secondary_color: #001636;
 --secondary_light_color: #002F4E;
---orange_color: #D13500;
+--orange_color: #d13500;
 --grey_color: #757575;
 --grey_dark_color: #4C4C4C;
 --white_color: #fff;
@@ -76,6 +76,7 @@ h1,h2,h3,h4,h5,h6 {
   text-decoration: none;
   transform: scaleX(1);
   transition: all 350ms ease-in-out;
+  border: none;
 }
 
 .btn:hover{

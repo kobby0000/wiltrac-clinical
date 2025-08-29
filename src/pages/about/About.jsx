@@ -1,5 +1,6 @@
 import React from 'react';
 import './About.css';
+import ScrollToTop from '../../components/scollToTop/ScrollToTop';
 
 const About = () => {
   return (
@@ -34,47 +35,47 @@ const About = () => {
         </div>
       </section>
       <section id="about_numbers">
-      <div className="about_numbers_wrapper text_center">
-        <div className="main">
-          <p>10<span>+</span></p>
-          <p>Years of service</p>
+        <div className="about_numbers_wrapper text_center">
+          <div className="main">
+            <p>10<span>+</span></p>
+            <p>Years of service</p>
+          </div>
+          <div className="main">
+            <p>50<span>+</span> </p>
+            <p>Customer Satisfaction</p>
+          </div>
+          <div className="main">
+            <p>17<span>+</span></p>
+            <p>Team Members</p>
+          </div>
+          <div className="main">
+            <p>99<span>%</span></p>
+            <p>Years of service</p>
+          </div>
         </div>
-        <div className="main">
-          <p>50<span>+</span> </p>
-          <p>Customer Satisfaction</p>
-        </div>
-        <div className="main">
-          <p>17<span>+</span></p>
-          <p>Team Members</p>
-        </div>
-        <div className="main">
-          <p>99<span>%</span></p>
-          <p>Years of service</p>
-        </div>
-      </div>
       </section>
-        
+
 
       <section id="about_story">
-      <div className="about_story_wrapper container">
-        <div className="left">
-           <div className="heading">
-          <h2>Our History</h2>
-          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Corrupti magnam eligendi itaque ex quasi! Iure, quae!</p>
-        </div>
-        <p className="text">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Error, facere magni eaque modi molestias animi aperiam quia, placeat deleniti, voluptatibus optio maiores maxime temporibus eius. Deleniti similique, delectus velit exercitationem ducimus illo amet! Ab nobis eius, molestiae quidem nesciunt beatae consequuntur hic sit cum repellat dolorum facilis saepe expedita quasi reprehenderit fugit eaque alias provident architecto dolor accusantium culpa? At.
-        </p>
-        </div>
-        <div className="right">
-          {/* <img src="/public/truck2.jpg" alt="" />
+        <div className="about_story_wrapper container">
+          <div className="left">
+            <div className="heading">
+              <h2>Our History</h2>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Corrupti magnam eligendi itaque ex quasi! Iure, quae!</p>
+            </div>
+            <p className="text">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Error, facere magni eaque modi molestias animi aperiam quia, placeat deleniti, voluptatibus optio maiores maxime temporibus eius. Deleniti similique, delectus velit exercitationem ducimus illo amet! Ab nobis eius, molestiae quidem nesciunt beatae consequuntur hic sit cum repellat dolorum facilis saepe expedita quasi reprehenderit fugit eaque alias provident architecto dolor accusantium culpa? At.
+            </p>
+          </div>
+          <div className="right">
+            {/* <img src="/public/truck2.jpg" alt="" />
           <img src="/public/equipment3.jpg" alt="" /> */}
-          <img src="/public/groupworkers.jpg" alt="history group workers" />
+            <img src="/public/groupworkers.jpg" alt="history group workers" />
+          </div>
         </div>
-      </div>
-       
-      </section>
 
+      </section>
+      <ScrollToTop />
     </div>
   )
 }

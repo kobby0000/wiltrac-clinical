@@ -1,6 +1,7 @@
 import React from 'react'
 import './team.css';
 import CardLeadership from '../../components/cardleadership/CardLeadership';
+import ScrollToTop from '../../components/scollToTop/ScrollToTop';
 
 const Team = () => {
   return (
@@ -76,6 +77,7 @@ const Team = () => {
           </div>
         </div>
       </section>
+      <ScrollToTop />
     </div>
   )
 }

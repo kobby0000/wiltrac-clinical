@@ -2,6 +2,7 @@ import React from 'react'
 import './policy.css';
 import { Link } from 'react-router-dom';
 import { PiLessThan } from "react-icons/pi";
+import ScrollToTop from '../../components/scollToTop/ScrollToTop';
 
 const Policy = () => {
   return (
@@ -103,6 +104,7 @@ const Policy = () => {
 
 
       {/* Last Updated: [Insert Date] */}
+      <ScrollToTop />
 
     </section>
   )

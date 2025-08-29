@@ -12,6 +12,7 @@ import { MdAdminPanelSettings } from "react-icons/md";
 import { MdSupportAgent } from "react-icons/md";
 import { TbHospitalCircleFilled } from "react-icons/tb";
 import { FaClipboardCheck } from "react-icons/fa";
+import ScrollToTop from '../../components/scollToTop/ScrollToTop';
 
 
 
@@ -29,8 +30,8 @@ const Services = () => {
 
         <div className="service_specialization_wrapper container">
           <div className="heading">
-          <h2>What We Specialize In:</h2>
-          <p>We provide trusted truck sales and reliable medical equipment solutions, tailored to meet the needs of businesses, healthcare providers, and individuals with quality, efficiency, and care.”</p>
+            <h2>What We Specialize In:</h2>
+            <p>We provide trusted truck sales and reliable medical equipment solutions, tailored to meet the needs of businesses, healthcare providers, and individuals with quality, efficiency, and care.”</p>
           </div>
           <div className="spacialization_cards">
             <Specialization
@@ -69,7 +70,7 @@ const Services = () => {
               detail='Our technicians handle professional installation and setup of medical devices for hospitals and clinics. We ensure every piece of equipment is ready for safe and effective use.'
             />
             <Specialization
-              icon= {<MdAdminPanelSettings  />}
+              icon={<MdAdminPanelSettings />}
               title='Maintenance & Repair Services'
               detail='We provide regular maintenance and quick repair services to extend the lifespan of your medical equipment. Our reliable support keeps your healthcare facility running without interruption.'
             />
@@ -87,7 +88,7 @@ const Services = () => {
             <Specialization
               icon={<FaClipboardCheck />}
               title=' Consultation & Customized Solutions'
-              detail='We provide expert consultation to help businesses and healthcare providers make the right investment choices. Every solution is customized to meet your operational needs, budget, and long-term goals.'/>
+              detail='We provide expert consultation to help businesses and healthcare providers make the right investment choices. Every solution is customized to meet your operational needs, budget, and long-term goals.' />
           </div>
         </div>
       </section>
@@ -97,26 +98,26 @@ const Services = () => {
             <h3>We are here for you</h3>
             <p>We provide reliable, sustainable and quality services to all our clients.</p>
           </div>
-          
+
           <div className="bottom">
             <div className="bottom_truck container">
-          <div className="image"><img src="/public/truckworker1.jpg" alt="" /></div>
-          <div className="text">
-            <p>PRIORITIZE CUSTOMER EXPERIENCE</p>
-            <p>At Clinsol Engineering Service, your satisfaction is our top priority. We are committed to delivering a seamless and supportive customer experience from the very first interaction. Whether you’re interested in our truck sales or medical equipment solutions, our dedicated team is ready to answer your questions, provide guidance, and ensure you get exactly what you need. Reach out to us today — we’re here to serve you with professionalism, care, and efficiency.</p>
-          </div>
+              <div className="image"><img src="/public/truckworker1.jpg" alt="" /></div>
+              <div className="text">
+                <p>PRIORITIZE CUSTOMER EXPERIENCE</p>
+                <p>At Clinsol Engineering Service, your satisfaction is our top priority. We are committed to delivering a seamless and supportive customer experience from the very first interaction. Whether you’re interested in our truck sales or medical equipment solutions, our dedicated team is ready to answer your questions, provide guidance, and ensure you get exactly what you need. Reach out to us today — we’re here to serve you with professionalism, care, and efficiency.</p>
+              </div>
             </div>
             <div className="middle text_center">
-            <p>" At Wiltrac, we don’t just deliver products — we deliver trust. Every truck and every piece of medical equipment we provide is backed by our commitment to quality, reliability, and exceptional customer experience. "</p>
-          </div>
-            <div className="bottom_wiltrac container">
-          <div className="text">
-             <p>BUILDING SOLUTIONS - DRIVING GROWTH</p>
-            <p>We go beyond simply providing products but deliver solutions that create real impact. From supplying durable trucks that power businesses to equipping healthcare facilities with reliable medical equipment, we are committed to helping our clients grow. Every solution we offer is built on quality, innovation, and a dedication to your long-term success.</p>
+              <p>" At Wiltrac, we don’t just deliver products — we deliver trust. Every truck and every piece of medical equipment we provide is backed by our commitment to quality, reliability, and exceptional customer experience. "</p>
             </div>
-          <div className="image">
-           <img src="/public/solution.jpg" alt="" />
-          </div>
+            <div className="bottom_wiltrac container">
+              <div className="text">
+                <p>BUILDING SOLUTIONS - DRIVING GROWTH</p>
+                <p>We go beyond simply providing products but deliver solutions that create real impact. From supplying durable trucks that power businesses to equipping healthcare facilities with reliable medical equipment, we are committed to helping our clients grow. Every solution we offer is built on quality, innovation, and a dedication to your long-term success.</p>
+              </div>
+              <div className="image">
+                <img src="/public/solution.jpg" alt="" />
+              </div>
             </div>
           </div>
         </div>
@@ -131,8 +132,8 @@ const Services = () => {
           <a href="/contact" className="btn">Get In-Touch</a>
         </div>
       </section>
-      
 
+      <ScrollToTop />
     </div>
   )
 }

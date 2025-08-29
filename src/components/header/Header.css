@@ -83,17 +83,19 @@
     transition: all .3s ease;
     cursor: pointer;
     border: 1px solid #fff;
+    transition: all .3s ease-in-out;
 }
 
 .header_wrapper .main_links .contact a {
     color: #fff;
-    transition: color .3s ease;
+    transition:all .3s ease-in-out;
     display: inline-block;
 }
 
 .header_wrapper .main_links .contact:hover {
     background: #fff;
     outline: 1px solid var(--primary_color);
+    color: var(--primary_color);
 }
 
 .header_wrapper .main_links .contact:hover a {

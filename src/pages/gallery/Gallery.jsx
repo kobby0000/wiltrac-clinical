@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from "framer-motion";  // 👈 import animati
 import './gallery.css';
 import CardGallery from '../../components/cardGallery/CardGallery';
 import { galleryData, galleryTruckData, galleryWiltracData } from '../../assets/assets';
+import ScrollToTop from '../../components/scollToTop/ScrollToTop';
 
 
 
@@ -130,6 +131,7 @@ const Gallery = () => {
 
         </div>
       </section>
+      <ScrollToTop />
     </>
   );
 };

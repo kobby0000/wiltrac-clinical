@@ -3,6 +3,7 @@ import './Contact.css';
 import { FaPhone } from "react-icons/fa6";
 import { FaHouseUser } from "react-icons/fa";
 import { MdMarkEmailRead } from "react-icons/md";
+import ScrollToTop from '../../components/scollToTop/ScrollToTop';
 
 
 const Contact = () => {
@@ -71,6 +72,7 @@ const Contact = () => {
             </div>
         </div>
       </section>
+      <ScrollToTop />
     </div>
   )
 }

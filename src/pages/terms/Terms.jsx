@@ -2,6 +2,7 @@ import React from 'react';
 import './terms.css';
 import { Link } from 'react-router-dom';
 import { PiLessThan } from "react-icons/pi";
+import ScrollToTop from '../../components/scollToTop/ScrollToTop';
 
 const Terms = () => {
     return (
@@ -77,6 +78,7 @@ const Terms = () => {
                 We may update these Terms and Conditions at any time. Continued use of our website indicates acceptance of any changes.</div>
 
         </div>
+        <ScrollToTop />
         </section>
     )
 }

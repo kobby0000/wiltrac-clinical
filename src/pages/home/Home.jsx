@@ -4,6 +4,7 @@ import './Home.css';
 import Card from '../../components/card/Card';
 import ReviewCard from '../../components/reviewCard/ReviewCard';
 import FaqAccordion from '../../components/faqacordion/FaqAccordion';
+import ScrollToTop from '../../components/scollToTop/ScrollToTop';
 
 const showcaseData = [
   {
@@ -49,11 +50,11 @@ const Home = () => {
               <div className="home_btns">
                 {item.btn_1 && (
 
-                <Link to="/services" className="btn">{item.btn_1}</Link>
+                  <Link to="/services" className="btn">{item.btn_1}</Link>
                 )}
 
                 {item.btn_2 && (
-                  <Link to="/contact" className="btn btn-secondary">Contact Us</Link>
+                  <Link to="/contact-us" className="btn btn-secondary">Contact Us</Link>
                 )}
               </div>
             </div>
@@ -234,31 +235,31 @@ const Home = () => {
       </section>
 
       <section id="home_faq">
-        <div className="home_faq_wrapper container">          
-            <FaqAccordion />
+        <div className="home_faq_wrapper container">
+          <FaqAccordion />
         </div>
       </section>
 
       {/* ============ SECTION: PARTNERS ============ */}
       <section id="home_partners">
-      <div className="home_partners_wrapper container">
-        <div className="top text_center">
-          <span>
-          <h2>Our Partners</h2>
-          <div className="underline"></div>
-          </span>
-          <p>We collaborate with leading companies to provide the best medical equipment and services.</p>
+        <div className="home_partners_wrapper container">
+          <div className="top text_center">
+            <span>
+              <h2>Our Partners</h2>
+              <div className="underline"></div>
+            </span>
+            <p>We collaborate with leading companies to provide the best medical equipment and services.</p>
+          </div>
+          <div className="bottom">
+            <img src="/fda_logo.png" alt="Partner 1" />
+            <img src="/gsa_logo.png" alt="Partner 2" />
+            <img src="/gma_logo.jpg" alt="Partner 3" />
+            <img src="/gea_logo.svg" alt="Partner 4" />
+          </div>
         </div>
-        <div className="bottom">
-          <img src="/fda_logo.png" alt="Partner 1" />
-          <img src="/gsa_logo.png" alt="Partner 2" />
-          <img src="/gma_logo.jpg" alt="Partner 3" />
-          <img src="/gea_logo.svg" alt="Partner 4" />
-        </div>
-      </div>
 
       </section>
-
+      <ScrollToTop />
     </>
   )
 }
